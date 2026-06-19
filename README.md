@@ -21,6 +21,7 @@ The solution follows a complete end-to-end machine learning workflow:
 9. PCA Visualization
 10. Business Interpretation & Recommendations
 
+
 ## Repository Structure
 
 ```text
@@ -36,6 +37,22 @@ exercise_3/
 ```
 
 ---
+
+## Sample Outputs
+
+### Elbow Method
+
+![Elbow Plot](outputs/elbow_plot.png)
+
+### Silhouette Score Analysis
+
+![Silhouette Scores](outputs/silhouette_scores.png)
+
+### PCA Cluster Visualization
+
+![PCA Clusters](outputs/pca_clusters.png)
+
+
 
 # Retail Product Segmentation — Write-Up
 
